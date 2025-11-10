@@ -1,0 +1,8 @@
+# Cloudflare Pages Redirects Configuration for Agentcy.one
+
+# API routes - proxy to Cloudflare Workers
+/api/* https://agentcy-workers.pounds1.workers.dev/api/:splat 200
+
+# SPA fallback - serve index.html for all non-API routes
+/* /index.html 200
+
